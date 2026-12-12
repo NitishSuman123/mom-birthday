@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7f0">
+<title>Happy Birthday, Mom ❤️</title>
+<style>
+:root{--cream:#fff8f1;--paper:#fffdf9;--rose:#c66f73;--rose-dark:#96545b;--ink:#493c39;--muted:#887773;--gold:#c69a62;--line:#eadbd1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:5rem 1.4rem;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#fffdf9 0,#fff6ef 54%,#f6e8df 100%)}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#dba6a0;opacity:.35;font-size:clamp(6rem,17vw,13rem);animation:drift 8s ease-in-out infinite}
+.hero:before{left:5%;top:8%;transform:rotate(-18deg)}.hero:after{right:6%;bottom:7%;animation-delay:-3s}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;font:600 .72rem Arial,sans-serif;color:var(--rose-dark)}
+h1{font-size:clamp(3.4rem,10vw,7.3rem);line-height:1.02;font-weight:400;margin:.6rem 0 1rem;color:#754e4c}
+.hero p{font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:34rem;margin:0 auto;color:var(--muted)}
+.heart{color:var(--rose);font-size:2rem;margin:1.5rem 0}
+.scroll{display:inline-block;margin-top:2.2rem;padding:.75rem 1.35rem;border:1px solid #d8b5a8;border-radius:99px;color:var(--rose-dark);text-decoration:none;font:600 .78rem Arial,sans-serif;letter-spacing:.08em;transition:.2s}
+.scroll:hover{background:#f4e4dc;transform:translateY(-2px)}
+section{padding:5.5rem 1.25rem}
+.wrap{max-width:1050px;margin:auto}
+.section-kicker{text-align:center;color:var(--gold);font:600 .7rem Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(2.2rem,6vw,3.6rem);font-weight:400;line-height:1.15;color:#754e4c;margin:.45rem 0 1.5rem}
+.intro{text-align:center;max-width:43rem;margin:0 auto 2.5rem;color:var(--muted)}
+.letter-card{max-width:760px;margin:auto;padding:clamp(1.5rem,5vw,3.5rem);background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 50px #8d65500d;border-radius:5px;position:relative}
+.letter-card:before{content:"♡";position:absolute;top:-1.25rem;left:50%;transform:translateX(-50%);background:var(--cream);padding:0 .8rem;color:var(--rose);font-size:1.8rem}
+.letter-card p{font-size:1.13rem;margin:.5rem 0 1.15rem}
+.signoff{color:var(--rose-dark);font-style:italic;font-size:1.2rem;margin-top:1.7rem}
+.gallery-section{background:#f8eee7}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.photo{margin:0;background:var(--paper);padding:.55rem .55rem .9rem;box-shadow:0 7px 24px #60463b12;transform:rotate(var(--tilt,0deg));transition:transform .25s,box-shadow .25s}
+.photo:hover{transform:translateY(-5px) rotate(0);box-shadow:0 14px 30px #60463b20}
+.photo img{width:100%;height:290px;object-fit:cover;display:block;background:#eadbd1}
+.photo figcaption{padding:.75rem .45rem 0;text-align:center;color:var(--muted);font-size:.95rem}
+.photo:nth-child(3n+1){--tilt:-1deg}.photo:nth-child(3n+2){--tilt:1deg}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
+.reason{padding:1.5rem 1.2rem;text-align:center;border:1px solid var(--line);background:#fffaf6;border-radius:5px}
+.reason .symbol{font-size:1.7rem;color:var(--rose)}
+.reason h3{font-weight:400;font-size:1.35rem;margin:.45rem 0;color:#805654}
+.reason p{font-size:.97rem;color:var(--muted);margin:0}
+.final{background:linear-gradient(180deg,#f8eee7,#f2e0d8);text-align:center;overflow:hidden}
+.cake{font-size:5.2rem;line-height:1.3;filter:drop-shadow(0 7px 7px #8d655022);margin:.8rem}
+.final-note{max-width:38rem;margin:0 auto;color:var(--muted);font-size:1.12rem}
+.surprise{margin:1.8rem auto 0;border:0;border-radius:99px;padding:1rem 1.55rem;background:var(--rose);color:white;cursor:pointer;box-shadow:0 7px 20px #9d62622b;transition:.2s}
+.surprise:hover{background:var(--rose-dark);transform:translateY(-2px)}
+.hidden-message{display:none;max-width:38rem;margin:1.7rem auto 0;padding:1.4rem;background:#fffaf6;border:1px solid #e4c9be;border-radius:5px;color:#805654;font-size:1.18rem}
+.hidden-message.show{display:block;animation:appear .7s ease both}
+footer{text-align:center;padding:2rem 1rem;color:#9b8179;font-size:.9rem;background:#f2e0d8}
+footer span{color:var(--rose)}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -16px}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}.photo img{height:250px}.reasons{grid-template-columns:1fr}}
+@media(max-width:440px){section{padding:4.2rem 1rem}.gallery{gap:.65rem}.photo{padding:.4rem .4rem .7rem}.photo img{height:210px}.photo figcaption{font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little celebration for someone very special</div>
+    <h1>Happy Birthday,<br>Mom</h1>
+    <p>Today is all about you — your love, your laughter, and all the little things that make you who you are.</p>
+    <div class="heart">♡</div>
+    <a class="scroll" href="#letter">A NOTE FOR YOU ↓</a>
+  </div>
+</header>
+
+<main>
+<section id="letter">
+  <div class="wrap">
+    <div class="section-kicker">From the heart</div>
+    <h2>A little note for you</h2>
+    <div class="letter-card">
+      <p>Mom,</p>
+      <p>Happy Birthday! I may not say it every day, but I am so grateful for you. Thank you for your love, your care, your patience, and for always being there.</p>
+      <p>So many of my favorite memories have you in them. No matter how much time passes, the love and comfort you give me will always mean more than words can explain.</p>
+      <p>I hope this year brings you happiness, good health, peace, and all the beautiful things you deserve. You deserve to feel loved and celebrated every single day.</p>
+      <p class="signoff">I love you, Mom. Happy Birthday. ❤️</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="memories">
+  <div class="wrap">
+    <div class="section-kicker">Little pieces of forever</div>
+    <h2>Our memories</h2>
+    <p class="intro">A few moments, a lot of love, and memories I will always carry with me.</p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section id="special">
+  <div class="wrap">
+    <div class="section-kicker">A few things worth saying</div>
+    <h2>Why you are so special</h2>
+    <p class="intro">There are a million reasons to celebrate you. Here are just a few.</p>
+    <div class="reasons">
+      <article class="reason"><div class="symbol">♡</div><h3>Your love</h3><p>You make people feel cared for, supported, and at home.</p></article>
+      <article class="reason"><div class="symbol">✿</div><h3>Your strength</h3><p>You keep going, keep giving, and inspire more than you know.</p></article>
+      <article class="reason"><div class="symbol">☀</div><h3>Your warmth</h3><p>Your smile and presence make ordinary moments feel special.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="surprise">
+  <div class="wrap">
+    <div class="section-kicker">One more thing</div>
+    <h2>Make a wish, Mom</h2>
+    <div class="cake" aria-hidden="true">🎂</div>
+    <p class="final-note">I hope your day is filled with the same happiness you bring to the people around you. You deserve the world.</p>
+    <button class="surprise" id="wishButton" type="button">Open your birthday wish ✨</button>
+    <div class="hidden-message" id="wishMessage" aria-live="polite">No matter how old I get, I will always be grateful that I get to call you my Mom. I love you more than words can say. ❤️</div>
+  </div>
+</section>
+</main>
+<footer>Made with <span>♥</span>, just for you, Mom.</footer>
+<script>
+const memories = [
+  ["memory-01.jpg","A little moment from when I was small."],
+  ["memory-02.jpg","Growing up with you close by."],
+  ["memory-03.jpg","A family memory I will always keep."],
+  ["memory-04.jpg","Your smile makes every place feel warmer."],
+  ["memory-05.jpg","A day out, a memory kept."],
+  ["memory-06.jpg","A familiar smile by the water."],
+  ["memory-07.jpg","A beautiful day and a beautiful memory."],
+  ["memory-08.jpg","A little color, a little joy, and you."],
+  ["memory-09.jpg","A moment worth remembering."],
+  ["memory-10.jpg","A memory from our family story."],
+  ["memory-11.jpg","The people and moments that make life special."],
+  ["memory-12.jpg","A reminder of how far we have come."],
+  ["memory-13.jpg","A proud day and a proud moment."],
+  ["memory-14.jpg","Another memory to keep close."]
+];
+const gallery=document.getElementById("gallery");
+memories.forEach(([file,caption],i)=>{
+  const figure=document.createElement("figure");
+  figure.className="photo";
+  const img=document.createElement("img");
+  img.src="images/"+file; img.alt="Family memory "+(i+1); img.loading="lazy";
+  const cap=document.createElement("figcaption"); cap.textContent=caption;
+  figure.append(img,cap); gallery.append(figure);
+});
+document.getElementById("wishButton").addEventListener("click",()=>{
+  document.getElementById("wishMessage").classList.add("show");
+  document.getElementById("wishButton").textContent="A wish made with love ❤️";
+});
+</script>
+</body>
+</html>
